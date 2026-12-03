@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width,initial-scale=1.0" name="viewport">
+    <title>Meu Carrinho - Danado's Tech</title>
+    <link href="css/style.css" rel="stylesheet">
+    <script defer src="js/catalogo.js"></script>
+    <script defer src="js/carrinho.js"></script>
+  </head>
+  <body>
+    <div id="display">
+      <header>
+        <a aria-label="Voltar à página inicial" class="link-logo" href="index.html"><img alt="Danado's Tech" id="logo" src="img/logo.png"></a>
+        <div class="barra-pesquisa">
+          <input aria-label="Pesquisar" placeholder="O que você deseja da Danado's Tech?" type="search">
+          <button type="button">🔍</button>
+        </div>
+        <a aria-label="Abrir carrinho de compras" href="carrinho.html" id="carrinho">
+          <img alt="Carrinho" class="icone-carrinho" src="img/carrinho.svg">
+          <span aria-live="polite" class="quantidade-carrinho">0</span>
+          <span class="texto-carrinho">Suas Compras</span>
+        </a>
+        <div id="topo">
+          <p id="cadastro">Entre ou <a href="cadastro.html">Cadastre-se</a></p>
+        </div>
+      </header>
+    </div>
+    <nav>
+      <div class="produtos">
+        <a href="index.html">Tela principal</a>
+        <a href="pcgamer.html">PC Gamer</a>
+        <a href="notebooks.html">Notebooks</a>
+        <a href="hardware.html">Hardware</a>
+        <a href="perifericos.html">Periféricos</a>
+        <a href="smartphones.html">Smartphones</a>
+        <a href="tvs.html">TVs</a>
+        <a href="consoles.html">Consoles</a>
+      </div>
+    </nav>
+    <main class="pagina-carrinho">
+      <h1>Meu carrinho de compras</h1>
+      <p class="descricao-carrinho">Confira os produtos adicionados e ajuste as quantidades.</p>
+      <div class="layout-carrinho">
+        <section class="itens-carrinho">
+          <div class="cabecalho-carrinho">
+            <h2>Produtos no carrinho</h2>
+            <span id="quantidade-produtos">0 item(ns)</span>
+          </div>
+          <div aria-live="polite" id="listaCarrinho"></div>
+          <div class="estado-vazio" id="carrinho-vazio">
+            <div class="simbolo-vazio">🛒</div>
+            <h3>Seu carrinho está vazio!</h3>
+            <p>Adicione produtos para começar.</p>
+            <a class="continuar-comprando" href="index.html#catalogo-completo">Ver produtos</a>
+          </div>
+        </section>
+        <aside class="resumo-carrinho">
+          <h2>Resumo do pedido</h2>
+          <div class="resumo-linha">
+            <span>Subtotal</span>
+            <strong id="subtotal">R$ 0,00</strong>
+          </div>
+          <div class="resumo-linha linha-total">
+            <span>Total</span>
+            <strong id="total">R$ 0,00</strong>
+          </div>
+          <p class="observacao-total" id="observacao-total">Frete não incluído.</p>
+          <button class="botao-finalizar" id="finalizar-compra" type="button">Simular pedido</button>
+          <button class="botao-limpar" id="limpar-carrinho" type="button">Limpar carrinho</button>
+          <p class="aviso-academico">Projeto acadêmico: nenhum pagamento real é realizado.</p>
+        </aside>
+      </div>
+      <a class="voltar-compras" href="index.html#catalogo-completo">← Continuar comprando</a>
+    </main>
+    <footer>
+      <p>© 2026 Danado's Tech</p>
+      <p>Projeto acadêmico - ADS</p>
+      <a class="fim" href="apresentacao.html">Ver Integrantes</a>
+    </footer>
+  </body>
+</html>
