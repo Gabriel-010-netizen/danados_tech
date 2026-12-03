@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Danado´s Tech</title>
+    <link href="css/style.css" rel="stylesheet">
+    <script defer src="js/catalogo.js"></script>
+    <script defer src="js/carrinho.js"></script>
+    <script defer src="js/vitrine.js"></script>
+  </head>
+  <body>
+    <div id="display">
+      <header>
+        <a aria-label="Voltar à página inicial" class="link-logo" href="index.html"><img alt="logo Danado´s" id="logo" src="img/logo.png"></a>
+        <div class="barra-pesquisa">
+          <input placeholder="O que você deseja da Danado´s?" type="search">
+          <button>🔍</button>
+        </div>
+        <a aria-label="Abrir carrinho de compras" href="carrinho.html" id="carrinho">
+          <img alt="Carrinho" class="icone-carrinho" src="img/carrinho.svg">
+          <span aria-live="polite" class="quantidade-carrinho">0</span>
+          <span class="texto-carrinho">Suas Compras</span>
+        </a>
+        <div id="topo">
+          <p id="cadastro">Entre ou <br><a href="cadastro.html"> Cadastre-se</a></p>
+        </div>
+      </header>
+    </div>
+    <nav>
+
+      <div class="produtos">
+        <a href="pcgamer.html">PC Gamer</a>
+        <a href="notebooks.html">Notebooks</a>
+        <a href="hardware.html">Hardware</a>
+        <a href="perifericos.html">Periféricos</a>
+        <a href="smartphones.html">Smartphones</a>
+        <a href="tvs.html">TVs</a>
+        <a href="consoles.html">Consoles</a>
+      </div>
+    </nav>
+    <section class="seção">
+      <h3>PC GAMER</h3>
+      <h2>Desempenho para <br><span>todos os niveis</span></h2>
+      <br>
+      <p>Monte ou escolha o seu setup ideal com as melhores marcas e o melhor custo- <br>beneficio.</p>
+      <br>
+      <a href="pcgamer.html">Confira agora</a>
+    </section>
+    <div class="beneficios">
+      <div class="beneficio">
+        <h3>Frete Grátis</h3>
+        <p>acima de R$ 199</p>
+      </div>
+      <div class="beneficio">
+        <h3>Compra Segura</h3>
+        <p>dados protegidos</p>
+      </div>
+      <div class="beneficio">
+        <h3>Até 12x</h3>
+        <p>no cartão</p>
+      </div>
+      <div class="beneficio">
+        <h3>Cupons</h3>
+        <p>melhores ofertas</p>
+      </div>
+    </div>
+    <h2 class="destaque">Destaques da Semana</h2>
+    <div class="cards">
+      <div class="card">
+        <a href="produtos/destaques/pc-gamer.html"><img alt="pc gamer" src="img/pc1.jpeg"></a>
+        <h3>PC Gamer</h3>
+        <p data-preco-id="destaque-pc-gamer">R$ 4.500,00</p>
+        <button class="adicionar-card" data-add-cart="destaque-pc-gamer" type="button">Adicionar ao carrinho</button>
+      </div>
+      <div class="card">
+        <a href="produtos/destaques/tv-lg.html"><img alt="tv lg" src="img/tv lg.jpeg"></a>
+        <h3>TV LG</h3>
+        <p data-preco-id="destaque-tv-lg">R$ 7.000,00</p>
+        <button class="adicionar-card" data-add-cart="destaque-tv-lg" type="button">Adicionar ao carrinho</button>
+      </div>
+      <div class="card">
+        <a href="produtos/smartphones/produto-smartphones-02.html"><img alt="celular" src="img/celular samsung.jpeg"></a>
+        <h3>Samsung Galaxy A56</h3>
+        <p data-preco-id="smartphones-02">R$ 2.500,00</p>
+        <button class="adicionar-card" data-add-cart="smartphones-02" type="button">Adicionar ao carrinho</button>
+      </div>
+      <div class="card">
+        <a href="produtos/destaques/mouse-logitech.html"><img alt="mouse" src="img/mouse.jpeg"></a>
+        <h3>Mouse Gamer Logitech G</h3>
+        <p data-preco-id="destaque-mouse-logitech">R$ 800,00</p>
+        <button class="adicionar-card" data-add-cart="destaque-mouse-logitech" type="button">Adicionar ao carrinho</button>
+      </div>
+      <div class="card">
+        <a href="produtos/consoles/produto-consoles-05.html"><img alt="ps5" src="img/ps5slim.jpeg"></a>
+        <h3>PS5 Slim</h3>
+        <p data-preco-id="consoles-05">R$ 4.200,00</p>
+        <button class="adicionar-card" data-add-cart="consoles-05" type="button">Adicionar ao carrinho</button>
+      </div>
+      <div class="card">
+        <a href="produtos/destaques/ssd-samsung-990.html"><img alt="" src="img/ssd.jpeg"></a>
+        <h3>SSD Samsung Pro NVme 990</h3>
+        <p data-preco-id="destaque-ssd-samsung-990">R$ 2.000,00</p>
+        <button class="adicionar-card" data-add-cart="destaque-ssd-samsung-990" type="button">Adicionar ao carrinho</button>
+      </div>
+    </div>
+    <section id="catalogo-completo">
+      <h2 class="destaque">Todos os nossos produtos</h2>
+      <p class="catalogo-intro">Confira os 140 produtos do catálogo, organizados por departamento. Clique na imagem para ver os detalhes.</p>
+      <div class="filtros-catalogo">
+        <input aria-label="Buscar produtos" id="busca-produtos" placeholder="Buscar nos 140 produtos..." type="search">
+        <select aria-label="Filtrar departamento" id="filtro-categoria">
+          <option value="">Todos os departamentos</option>
+          <option value="pcgamer">PC Gamer</option>
+          <option value="notebooks">Notebooks</option>
+          <option value="hardware">Hardware</option>
+          <option value="perifericos">Periféricos</option>
+          <option value="smartphones">Smartphones</option>
+          <option value="tvs">TVs</option>
+          <option value="consoles">Consoles</option>
+        </select>
+        <span id="resultado-busca">140 produtos</span>
+      </div>
+      <section class="bloco-categoria" data-categoria="pcgamer">
+        <h3 class="titulo-categoria">PC Gamer</h3>
+        <div class="cards grade-catalogo">
+          <article class="card card-catalogo" data-busca="pc gamer ryzen 5 rtx 4060" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-01.html"><img alt="PC gamer Ryzen 5 RTX 4060" loading="lazy" src="img/pc1.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-01.html"><h3>PC gamer Ryzen 5 RTX 4060</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-01">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-01" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer i5 rtx 4060" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-02.html"><img alt="PC gamer i5 RTX 4060" loading="lazy" src="img/pc2.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-02.html"><h3>PC gamer i5 RTX 4060</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-02">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-02" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer ryzen 7 rtx 4070" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-03.html"><img alt="PC gamer Ryzen 7 RTX 4070" loading="lazy" src="img/pc3.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-03.html"><h3>PC gamer Ryzen 7 RTX 4070</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-03">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-03" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer i7 rtx 4070" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-04.html"><img alt="PC gamer i7 RTX 4070" loading="lazy" src="img/pc4.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-04.html"><h3>PC gamer i7 RTX 4070</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-04">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-04" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer de entrada" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-05.html"><img alt="PC gamer de entrada" loading="lazy" src="img/pc5.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-05.html"><h3>PC gamer de entrada</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-05">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-05" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer barato" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-06.html"><img alt="PC gamer barato" loading="lazy" src="img/pc6.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-06.html"><h3>PC gamer barato</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-06">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-06" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer rx 7600" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-07.html"><img alt="PC gamer RX 7600" loading="lazy" src="img/pc1.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-07.html"><h3>PC gamer RX 7600</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-07">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-07" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer ryzen 5 5600" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-08.html"><img alt="PC gamer Ryzen 5 5600" loading="lazy" src="img/pc2.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-08.html"><h3>PC gamer Ryzen 5 5600</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-08">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-08" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer i3 gtx 1650" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-09.html"><img alt="PC gamer i3 GTX 1650" loading="lazy" src="img/pc3.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-09.html"><h3>PC gamer i3 GTX 1650</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-09">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-09" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer 16gb ram ssd" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-10.html"><img alt="PC gamer 16GB RAM SSD" loading="lazy" src="img/pc4.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-10.html"><h3>PC gamer 16GB RAM SSD</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-10">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-10" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer 32gb ram" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-11.html"><img alt="PC gamer 32GB RAM" loading="lazy" src="img/pc5.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-11.html"><h3>PC gamer 32GB RAM</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-11">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-11" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer branco" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-12.html"><img alt="PC gamer branco" loading="lazy" src="img/pc6.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-12.html"><h3>PC gamer branco</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-12">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-12" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer rgb" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-13.html"><img alt="PC gamer RGB" loading="lazy" src="img/pc1.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-13.html"><h3>PC gamer RGB</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-13">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-13" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer completo com monitor" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-14.html"><img alt="PC gamer completo com monitor" loading="lazy" src="img/pc2.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-14.html"><h3>PC gamer completo com monitor</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-14">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-14" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer para streaming" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-15.html"><img alt="PC gamer para streaming" loading="lazy" src="img/pc3.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-15.html"><h3>PC gamer para streaming</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-15">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-15" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer rtx 5060" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-16.html"><img alt="PC gamer RTX 5060" loading="lazy" src="img/pc4.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-16.html"><h3>PC gamer RTX 5060</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-16">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-16" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer rtx 5070" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-17.html"><img alt="PC gamer RTX 5070" loading="lazy" src="img/pc5.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-17.html"><h3>PC gamer RTX 5070</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-17">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-17" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer ryzen 7 7800x3d" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-18.html"><img alt="PC gamer Ryzen 7 7800X3D" loading="lazy" src="img/pc6.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-18.html"><h3>PC gamer Ryzen 7 7800X3D</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-18">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-18" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer mini itx" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-19.html"><img alt="PC gamer mini ITX" loading="lazy" src="img/pc1.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-19.html"><h3>PC gamer mini ITX</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-19">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-19" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="pc gamer custo-benefício" data-categoria="pcgamer">
+            <a class="link-produto" href="produtos/pcgamer/produto-pcgamer-20.html"><img alt="PC gamer custo-benefício" loading="lazy" src="img/pc2.jpeg"></a>
+            <a class="nome-produto" href="produtos/pcgamer/produto-pcgamer-20.html"><h3>PC gamer custo-benefício</h3></a>
+            <p class="valor-produto" data-preco-id="pcgamer-20">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="pcgamer-20" type="button">Adicionar ao carrinho</button>
+          </article>
+        </div>
+      </section>
+      <section class="bloco-categoria" data-categoria="notebooks">
+        <h3 class="titulo-categoria">Notebooks</h3>
+        <div class="cards grade-catalogo">
+          <article class="card card-catalogo" data-busca="notebook gamer" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-01.html"><img alt="Notebook gamer" loading="lazy" src="img/notebook acer.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-01.html"><h3>Notebook gamer</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-01">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-01" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook gamer rtx 4050" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-02.html"><img alt="Notebook gamer RTX 4050" loading="lazy" src="img/notebook asus.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-02.html"><h3>Notebook gamer RTX 4050</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-02">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-02" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook i5 16gb" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-03.html"><img alt="Notebook i5 16GB" loading="lazy" src="img/notebook asus2.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-03.html"><h3>Notebook i5 16GB</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-03">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-03" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook ryzen 5" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-04.html"><img alt="Notebook Ryzen 5" loading="lazy" src="img/notebook lenovo.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-04.html"><h3>Notebook Ryzen 5</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-04">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-04" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook ryzen 7" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-05.html"><img alt="Notebook Ryzen 7" loading="lazy" src="img/notebook lenovo2.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-05.html"><h3>Notebook Ryzen 7</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-05">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-05" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook i7" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-06.html"><img alt="Notebook i7" loading="lazy" src="img/notebook msi.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-06.html"><h3>Notebook i7</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-06">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-06" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook ssd 512gb" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-07.html"><img alt="Notebook SSD 512GB" loading="lazy" src="img/notebook acer.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-07.html"><h3>Notebook SSD 512GB</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-07">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-07" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook barato" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-08.html"><img alt="Notebook barato" loading="lazy" src="img/notebook asus.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-08.html"><h3>Notebook barato</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-08">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-08" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook para estudante" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-09.html"><img alt="Notebook para estudante" loading="lazy" src="img/notebook asus2.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-09.html"><h3>Notebook para estudante</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-09">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-09" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook para trabalho" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-10.html"><img alt="Notebook para trabalho" loading="lazy" src="img/notebook lenovo.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-10.html"><h3>Notebook para trabalho</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-10">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-10" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook 15.6 polegadas" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-11.html">
+              <img alt="Notebook 15.6 polegadas" loading="lazy" src="img/notebook lenovo2.jpeg">
+            </a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-11.html"><h3>Notebook 15.6 polegadas</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-11">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-11" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook 14 polegadas" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-12.html"><img alt="Notebook 14 polegadas" loading="lazy" src="img/notebook msi.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-12.html"><h3>Notebook 14 polegadas</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-12">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-12" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook acer aspire" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-13.html"><img alt="Notebook Acer Aspire" loading="lazy" src="img/notebook acer.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-13.html"><h3>Notebook Acer Aspire</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-13">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-13" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook lenovo ideapad" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-14.html">
+              <img alt="Notebook Lenovo IdeaPad" loading="lazy" src="img/notebook lenovo.jpeg">
+            </a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-14.html"><h3>Notebook Lenovo IdeaPad</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-14">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-14" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook dell inspiron" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-15.html"><img alt="Notebook Dell Inspiron" loading="lazy" src="img/notebook asus2.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-15.html"><h3>Notebook Dell Inspiron</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-15">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-15" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook samsung galaxy book" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-16.html">
+              <img alt="Notebook Samsung Galaxy Book" loading="lazy" src="img/notebook lenovo.jpeg">
+            </a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-16.html"><h3>Notebook Samsung Galaxy Book</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-16">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-16" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook asus vivobook" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-17.html"><img alt="Notebook Asus Vivobook" loading="lazy" src="img/notebook asus.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-17.html"><h3>Notebook Asus Vivobook</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-17">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-17" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook gamer acer nitro" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-18.html">
+              <img alt="Notebook gamer Acer Nitro" loading="lazy" src="img/notebook acer.jpeg">
+            </a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-18.html"><h3>Notebook gamer Acer Nitro</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-18">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-18" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="macbook air" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-19.html"><img alt="MacBook Air" loading="lazy" src="img/notebook acer.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-19.html"><h3>MacBook Air</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-19">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-19" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="notebook 2 em 1" data-categoria="notebooks">
+            <a class="link-produto" href="produtos/notebooks/produto-notebooks-20.html"><img alt="Notebook 2 em 1" loading="lazy" src="img/notebook asus.jpeg"></a>
+            <a class="nome-produto" href="produtos/notebooks/produto-notebooks-20.html"><h3>Notebook 2 em 1</h3></a>
+            <p class="valor-produto" data-preco-id="notebooks-20">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="notebooks-20" type="button">Adicionar ao carrinho</button>
+          </article>
+        </div>
+      </section>
+      <section class="bloco-categoria" data-categoria="hardware">
+        <h3 class="titulo-categoria">Hardware</h3>
+        <div class="cards grade-catalogo">
+          <article class="card card-catalogo" data-busca="placa de vídeo rtx 4060" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-01.html"><img alt="Placa de vídeo RTX 4060" loading="lazy" src="img/gpu_generic.png"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-01.html"><h3>Placa de vídeo RTX 4060</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-01">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-01" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="placa de vídeo rx 7600" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-02.html"><img alt="Placa de vídeo RX 7600" loading="lazy" src="img/gpu_generic.png"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-02.html"><h3>Placa de vídeo RX 7600</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-02">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-02" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="placa de vídeo rtx 5060" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-03.html"><img alt="Placa de vídeo RTX 5060" loading="lazy" src="img/gpu_generic.png"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-03.html"><h3>Placa de vídeo RTX 5060</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-03">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-03" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="processador ryzen 5 5600" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-04.html"><img alt="Processador Ryzen 5 5600" loading="lazy" src="img/processador.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-04.html"><h3>Processador Ryzen 5 5600</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-04">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-04" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="processador ryzen 7 7800x3d" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-05.html"><img alt="Processador Ryzen 7 7800X3D" loading="lazy" src="img/processador.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-05.html"><h3>Processador Ryzen 7 7800X3D</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-05">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-05" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="processador intel core i5" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-06.html"><img alt="Processador Intel Core i5" loading="lazy" src="img/processador.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-06.html"><h3>Processador Intel Core i5</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-06">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-06" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="processador intel core i7" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-07.html"><img alt="Processador Intel Core i7" loading="lazy" src="img/processador.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-07.html"><h3>Processador Intel Core i7</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-07">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-07" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="placa-mãe b550" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-08.html"><img alt="Placa-mãe B550" loading="lazy" src="img/placa mae.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-08.html"><h3>Placa-mãe B550</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-08">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-08" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="placa-mãe b650" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-09.html"><img alt="Placa-mãe B650" loading="lazy" src="img/placa mae.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-09.html"><h3>Placa-mãe B650</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-09">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-09" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="placa-mãe b760" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-10.html"><img alt="Placa-mãe B760" loading="lazy" src="img/placa mae.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-10.html"><h3>Placa-mãe B760</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-10">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-10" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="memória ram ddr4 16gb" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-11.html"><img alt="Memória RAM DDR4 16GB" loading="lazy" src="img/memoria ram.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-11.html"><h3>Memória RAM DDR4 16GB</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-11">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-11" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="memória ram ddr5 32gb" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-12.html"><img alt="Memória RAM DDR5 32GB" loading="lazy" src="img/memoria ram.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-12.html"><h3>Memória RAM DDR5 32GB</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-12">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-12" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="ssd nvme 1tb" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-13.html"><img alt="SSD NVMe 1TB" loading="lazy" src="img/ssd.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-13.html"><h3>SSD NVMe 1TB</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-13">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-13" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="ssd sata 480gb" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-14.html"><img alt="SSD SATA 480GB" loading="lazy" src="img/ssd.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-14.html"><h3>SSD SATA 480GB</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-14">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-14" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="hd 2tb" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-15.html"><img alt="HD 2TB" loading="lazy" src="img/hd_2tb.png"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-15.html"><h3>HD 2TB</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-15">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-15" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="fonte 650w 80 plus" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-16.html"><img alt="Fonte 650W 80 Plus" loading="lazy" src="img/fonte.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-16.html"><h3>Fonte 650W 80 Plus</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-16">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-16" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="fonte 750w" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-17.html"><img alt="Fonte 750W" loading="lazy" src="img/fonte.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-17.html"><h3>Fonte 750W</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-17">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-17" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="gabinete gamer" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-18.html"><img alt="Gabinete gamer" loading="lazy" src="img/pc1.jpeg"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-18.html"><h3>Gabinete gamer</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-18">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-18" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="water cooler" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-19.html"><img alt="Water cooler" loading="lazy" src="img/water_cooler.png"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-19.html"><h3>Water cooler</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-19">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-19" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="air cooler processador" data-categoria="hardware">
+            <a class="link-produto" href="produtos/hardware/produto-hardware-20.html"><img alt="Air cooler processador" loading="lazy" src="img/air_cooler.png"></a>
+            <a class="nome-produto" href="produtos/hardware/produto-hardware-20.html"><h3>Air cooler processador</h3></a>
+            <p class="valor-produto" data-preco-id="hardware-20">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="hardware-20" type="button">Adicionar ao carrinho</button>
+          </article>
+        </div>
+      </section>
+      <section class="bloco-categoria" data-categoria="perifericos">
+        <h3 class="titulo-categoria">Periféricos</h3>
+        <div class="cards grade-catalogo">
+          <article class="card card-catalogo" data-busca="teclado mecânico" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-01.html"><img alt="Teclado mecânico" loading="lazy" src="img/teclado logitech.jpeg"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-01.html"><h3>Teclado mecânico</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-01">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-01" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="teclado gamer redragon" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-02.html">
+              <img alt="Teclado gamer Redragon" loading="lazy" src="img/teclado razor.jpeg">
+            </a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-02.html"><h3>Teclado gamer Redragon</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-02">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-02" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="mouse gamer" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-03.html"><img alt="Mouse gamer" loading="lazy" src="img/mouse.jpeg"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-03.html"><h3>Mouse gamer</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-03">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-03" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="mouse sem fio" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-04.html"><img alt="Mouse sem fio" loading="lazy" src="img/mouse.jpeg"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-04.html"><h3>Mouse sem fio</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-04">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-04" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="mousepad gamer" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-05.html"><img alt="Mousepad gamer" loading="lazy" src="img/mousepad_gamer.png"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-05.html"><h3>Mousepad gamer</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-05">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-05" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="headset gamer" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-06.html"><img alt="Headset gamer" loading="lazy" src="img/fone.jpeg"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-06.html"><h3>Headset gamer</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-06">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-06" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="fone de ouvido bluetooth" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-07.html"><img alt="Fone de ouvido Bluetooth" loading="lazy" src="img/fone.jpeg"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-07.html"><h3>Fone de ouvido Bluetooth</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-07">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-07" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="monitor gamer 144hz" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-08.html"><img alt="Monitor gamer 144Hz" loading="lazy" src="img/monitor_gamer.png"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-08.html"><h3>Monitor gamer 144Hz</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-08">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-08" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="monitor 24 polegadas" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-09.html"><img alt="Monitor 24 polegadas" loading="lazy" src="img/monitor_gamer.png"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-09.html"><h3>Monitor 24 polegadas</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-09">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-09" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="monitor 27 polegadas" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-10.html"><img alt="Monitor 27 polegadas" loading="lazy" src="img/monitor_gamer.png"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-10.html"><h3>Monitor 27 polegadas</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-10">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-10" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="monitor ultrawide" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-11.html"><img alt="Monitor ultrawide" loading="lazy" src="img/monitor_ultrawide.png"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-11.html"><h3>Monitor ultrawide</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-11">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-11" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="webcam full hd" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-12.html"><img alt="Webcam Full HD" loading="lazy" src="img/webcam.jpeg"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-12.html"><h3>Webcam Full HD</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-12">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-12" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="microfone condensador usb" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-13.html">
+              <img alt="Microfone condensador USB" loading="lazy" src="img/microfone_usb.png">
+            </a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-13.html"><h3>Microfone condensador USB</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-13">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-13" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="cadeira gamer" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-14.html"><img alt="Cadeira gamer" loading="lazy" src="img/cadeira_gamer.png"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-14.html"><h3>Cadeira gamer</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-14">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-14" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="mesa gamer" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-15.html"><img alt="Mesa gamer" loading="lazy" src="img/mesa_gamer.png"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-15.html"><h3>Mesa gamer</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-15">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-15" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="controle ps5" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-16.html"><img alt="Controle PS5" loading="lazy" src="img/controle_branco.png"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-16.html"><h3>Controle PS5</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-16">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-16" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="controle xbox" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-17.html"><img alt="Controle Xbox" loading="lazy" src="img/controle_preto.png"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-17.html"><h3>Controle Xbox</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-17">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-17" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="caixa de som gamer" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-18.html"><img alt="Caixa de som gamer" loading="lazy" src="img/caixa_som_gamer.png"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-18.html"><h3>Caixa de som gamer</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-18">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-18" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="hub usb" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-19.html"><img alt="Hub USB" loading="lazy" src="img/hub_usb.png"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-19.html"><h3>Hub USB</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-19">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-19" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="suporte de monitor" data-categoria="perifericos">
+            <a class="link-produto" href="produtos/perifericos/produto-perifericos-20.html"><img alt="Suporte de monitor" loading="lazy" src="img/suporte_monitor.png"></a>
+            <a class="nome-produto" href="produtos/perifericos/produto-perifericos-20.html"><h3>Suporte de monitor</h3></a>
+            <p class="valor-produto" data-preco-id="perifericos-20">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="perifericos-20" type="button">Adicionar ao carrinho</button>
+          </article>
+        </div>
+      </section>
+      <section class="bloco-categoria" data-categoria="smartphones">
+        <h3 class="titulo-categoria">Smartphones</h3>
+        <div class="cards grade-catalogo">
+          <article class="card card-catalogo" data-busca="samsung galaxy s25" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-01.html"><img alt="Samsung Galaxy S25" loading="lazy" src="img/celulars25.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-01.html"><h3>Samsung Galaxy S25</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-01">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-01" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="samsung galaxy a56" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-02.html"><img alt="Samsung Galaxy A56" loading="lazy" src="img/celular samsung.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-02.html"><h3>Samsung Galaxy A56</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-02">R$ 2.500,00</p>
+            <button class="adicionar-card" data-add-cart="smartphones-02" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="samsung galaxy a36" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-03.html"><img alt="Samsung Galaxy A36" loading="lazy" src="img/celular samsung.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-03.html"><h3>Samsung Galaxy A36</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-03">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-03" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="iphone 16" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-04.html"><img alt="iPhone 16" loading="lazy" src="img/iphone16.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-04.html"><h3>iPhone 16</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-04">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-04" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="iphone 15" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-05.html"><img alt="iPhone 15" loading="lazy" src="img/iphone16.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-05.html"><h3>iPhone 15</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-05">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-05" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="iphone 17" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-06.html"><img alt="iPhone 17" loading="lazy" src="img/iphone16.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-06.html"><h3>iPhone 17</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-06">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-06" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="xiaomi redmi note 14" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-07.html"><img alt="Xiaomi Redmi Note 14" loading="lazy" src="img/celular redmi.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-07.html"><h3>Xiaomi Redmi Note 14</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-07">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-07" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="xiaomi poco x7" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-08.html"><img alt="Xiaomi Poco X7" loading="lazy" src="img/celular poco.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-08.html"><h3>Xiaomi Poco X7</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-08">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-08" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="motorola moto g85" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-09.html"><img alt="Motorola Moto G85" loading="lazy" src="img/celular motorola.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-09.html"><h3>Motorola Moto G85</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-09">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-09" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="motorola edge" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-10.html"><img alt="Motorola Edge" loading="lazy" src="img/celular motorola.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-10.html"><h3>Motorola Edge</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-10">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-10" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="smartphone 256gb" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-11.html"><img alt="Smartphone 256GB" loading="lazy" src="img/celular samsung.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-11.html"><h3>Smartphone 256GB</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-11">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-11" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="smartphone 5g" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-12.html"><img alt="Smartphone 5G" loading="lazy" src="img/celular samsung.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-12.html"><h3>Smartphone 5G</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-12">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-12" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="smartphone barato" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-13.html"><img alt="Smartphone barato" loading="lazy" src="img/celular samsung.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-13.html"><h3>Smartphone barato</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-13">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-13" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="smartphone gamer" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-14.html"><img alt="Smartphone gamer" loading="lazy" src="img/celular samsung.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-14.html"><h3>Smartphone gamer</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-14">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-14" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="celular bateria 5000mah" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-15.html">
+              <img alt="Celular bateria 5000mAh" loading="lazy" src="img/celular samsung.jpeg">
+            </a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-15.html"><h3>Celular bateria 5000mAh</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-15">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-15" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="samsung galaxy z flip" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-16.html">
+              <img alt="Samsung Galaxy Z Flip" loading="lazy" src="img/celular samsung.jpeg">
+            </a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-16.html"><h3>Samsung Galaxy Z Flip</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-16">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-16" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="motorola razr" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-17.html"><img alt="Motorola Razr" loading="lazy" src="img/celular motorola.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-17.html"><h3>Motorola Razr</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-17">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-17" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="realme" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-18.html"><img alt="Realme" loading="lazy" src="img/celular samsung.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-18.html"><h3>Realme</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-18">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-18" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="celular android 128gb" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-19.html">
+              <img alt="Celular Android 128GB" loading="lazy" src="img/celular samsung.jpeg">
+            </a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-19.html"><h3>Celular Android 128GB</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-19">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-19" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="iphone 17 pro" data-categoria="smartphones">
+            <a class="link-produto" href="produtos/smartphones/produto-smartphones-20.html"><img alt="iPhone 17 Pro" loading="lazy" src="img/iphone16.jpeg"></a>
+            <a class="nome-produto" href="produtos/smartphones/produto-smartphones-20.html"><h3>iPhone 17 Pro</h3></a>
+            <p class="valor-produto" data-preco-id="smartphones-20">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="smartphones-20" type="button">Adicionar ao carrinho</button>
+          </article>
+        </div>
+      </section>
+      <section class="bloco-categoria" data-categoria="tvs">
+        <h3 class="titulo-categoria">TVs</h3>
+        <div class="cards grade-catalogo">
+          <article class="card card-catalogo" data-busca="smart tv 32 polegadas" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-01.html"><img alt="Smart TV 32 polegadas" loading="lazy" src="img/tv1.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-01.html"><h3>Smart TV 32 polegadas</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-01">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-01" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="smart tv 43 polegadas 4k" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-02.html"><img alt="Smart TV 43 polegadas 4K" loading="lazy" src="img/tv2.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-02.html"><h3>Smart TV 43 polegadas 4K</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-02">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-02" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="smart tv 50 polegadas 4k" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-03.html"><img alt="Smart TV 50 polegadas 4K" loading="lazy" src="img/tv samsung2.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-03.html"><h3>Smart TV 50 polegadas 4K</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-03">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-03" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="smart tv 55 polegadas 4k" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-04.html"><img alt="Smart TV 55 polegadas 4K" loading="lazy" src="img/tv1.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-04.html"><h3>Smart TV 55 polegadas 4K</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-04">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-04" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="smart tv 65 polegadas 4k" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-05.html"><img alt="Smart TV 65 polegadas 4K" loading="lazy" src="img/tv2.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-05.html"><h3>Smart TV 65 polegadas 4K</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-05">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-05" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="smart tv 75 polegadas" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-06.html"><img alt="Smart TV 75 polegadas" loading="lazy" src="img/tv samsung2.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-06.html"><h3>Smart TV 75 polegadas</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-06">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-06" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="smart tv 85 polegadas" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-07.html"><img alt="Smart TV 85 polegadas" loading="lazy" src="img/tv1.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-07.html"><h3>Smart TV 85 polegadas</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-07">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-07" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv oled 55 polegadas" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-08.html"><img alt="TV OLED 55 polegadas" loading="lazy" src="img/tv lg.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-08.html"><h3>TV OLED 55 polegadas</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-08">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-08" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv oled 65 polegadas" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-09.html"><img alt="TV OLED 65 polegadas" loading="lazy" src="img/tv lg.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-09.html"><h3>TV OLED 65 polegadas</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-09">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-09" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv qled 55 polegadas" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-10.html"><img alt="TV QLED 55 polegadas" loading="lazy" src="img/tv samsung.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-10.html"><h3>TV QLED 55 polegadas</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-10">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-10" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv qled 65 polegadas" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-11.html"><img alt="TV QLED 65 polegadas" loading="lazy" src="img/tv samsung.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-11.html"><h3>TV QLED 65 polegadas</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-11">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-11" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv mini led" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-12.html"><img alt="TV Mini LED" loading="lazy" src="img/tv samsung2.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-12.html"><h3>TV Mini LED</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-12">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-12" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv samsung 4k" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-13.html"><img alt="TV Samsung 4K" loading="lazy" src="img/tv samsung.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-13.html"><h3>TV Samsung 4K</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-13">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-13" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv lg 4k" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-14.html"><img alt="TV LG 4K" loading="lazy" src="img/tv lg.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-14.html"><h3>TV LG 4K</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-14">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-14" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv tcl 4k" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-15.html"><img alt="TV TCL 4K" loading="lazy" src="img/tv tcl.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-15.html"><h3>TV TCL 4K</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-15">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-15" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv philips 4k" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-16.html"><img alt="TV Philips 4K" loading="lazy" src="img/tv1.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-16.html"><h3>TV Philips 4K</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-16">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-16" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv aoc 4k" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-17.html"><img alt="TV AOC 4K" loading="lazy" src="img/tv2.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-17.html"><h3>TV AOC 4K</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-17">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-17" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv hisense 4k" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-18.html"><img alt="TV Hisense 4K" loading="lazy" src="img/tv samsung2.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-18.html"><h3>TV Hisense 4K</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-18">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-18" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv sony bravia" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-19.html"><img alt="TV Sony Bravia" loading="lazy" src="img/tv1.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-19.html"><h3>TV Sony Bravia</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-19">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-19" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="tv 8k" data-categoria="tvs">
+            <a class="link-produto" href="produtos/tvs/produto-tvs-20.html"><img alt="TV 8K" loading="lazy" src="img/tv2.jpeg"></a>
+            <a class="nome-produto" href="produtos/tvs/produto-tvs-20.html"><h3>TV 8K</h3></a>
+            <p class="valor-produto" data-preco-id="tvs-20">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="tvs-20" type="button">Adicionar ao carrinho</button>
+          </article>
+        </div>
+      </section>
+      <section class="bloco-categoria" data-categoria="consoles">
+        <h3 class="titulo-categoria">Consoles</h3>
+        <div class="cards grade-catalogo">
+          <article class="card card-catalogo" data-busca="nintendo switch 2" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-01.html"><img alt="Nintendo Switch 2" loading="lazy" src="img/switch2.jpeg"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-01.html"><h3>Nintendo Switch 2</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-01">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-01" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="nintendo switch 2 mario kart world" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-02.html">
+              <img alt="Nintendo Switch 2 Mario Kart World" loading="lazy" src="img/switch2.jpeg">
+            </a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-02.html"><h3>Nintendo Switch 2 Mario Kart World</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-02">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-02" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="ps5 pro" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-03.html"><img alt="PS5 Pro" loading="lazy" src="img/ps5pro.jpeg"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-03.html"><h3>PS5 Pro</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-03">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-03" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="msi claw 8 ai" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-04.html"><img alt="MSI Claw 8 AI" loading="lazy" src="img/console_portatil.png"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-04.html"><h3>MSI Claw 8 AI</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-04">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-04" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="ps5 slim" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-05.html"><img alt="PS5 Slim" loading="lazy" src="img/ps5slim.jpeg"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-05.html"><h3>PS5 Slim</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-05">R$ 4.200,00</p>
+            <button class="adicionar-card" data-add-cart="consoles-05" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="playstation 5 slim edição digital" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-06.html">
+              <img alt="PlayStation 5 Slim edição digital" loading="lazy" src="img/ps5slim.jpeg">
+            </a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-06.html"><h3>PlayStation 5 Slim edição digital</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-06">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-06" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="playstation 5 slim com leitor de disco" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-07.html">
+              <img alt="PlayStation 5 Slim com leitor de disco" loading="lazy" src="img/ps5slim.jpeg">
+            </a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-07.html"><h3>PlayStation 5 Slim com leitor de disco</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-07">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-07" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="ps5 slim 1tb" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-08.html"><img alt="PS5 Slim 1TB" loading="lazy" src="img/ps5slim.jpeg"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-08.html"><h3>PS5 Slim 1TB</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-08">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-08" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="xbox series x" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-09.html"><img alt="Xbox Series X" loading="lazy" src="img/Xbox Series X.jpeg"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-09.html"><h3>Xbox Series X</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-09">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-09" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="xbox series x 2tb" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-10.html"><img alt="Xbox Series X 2TB" loading="lazy" src="img/Xbox Series X.jpeg"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-10.html"><h3>Xbox Series X 2TB</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-10">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-10" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="console portátil gamer" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-11.html"><img alt="Console portátil gamer" loading="lazy" src="img/console_portatil.png"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-11.html"><h3>Console portátil gamer</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-11">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-11" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="xbox series s" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-12.html"><img alt="Xbox Series S" loading="lazy" src="img/xbox series s.jpeg"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-12.html"><h3>Xbox Series S</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-12">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-12" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="xbox series s 512gb" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-13.html"><img alt="Xbox Series S 512GB" loading="lazy" src="img/xbox series s.jpeg"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-13.html"><h3>Xbox Series S 512GB</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-13">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-13" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="xbox series s 1tb" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-14.html"><img alt="Xbox Series S 1TB" loading="lazy" src="img/xbox series s.jpeg"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-14.html"><h3>Xbox Series S 1TB</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-14">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-14" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="rog xbox ally" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-15.html"><img alt="ROG Xbox Ally" loading="lazy" src="img/console_portatil.png"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-15.html"><h3>ROG Xbox Ally</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-15">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-15" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="rog xbox ally x" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-16.html"><img alt="ROG Xbox Ally X" loading="lazy" src="img/console_portatil.png"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-16.html"><h3>ROG Xbox Ally X</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-16">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-16" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="rog ally x" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-17.html"><img alt="ROG Ally X" loading="lazy" src="img/console_portatil.png"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-17.html"><h3>ROG Ally X</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-17">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-17" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="steam deck oled" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-18.html"><img alt="Steam Deck OLED" loading="lazy" src="img/console_portatil.png"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-18.html"><h3>Steam Deck OLED</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-18">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-18" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="legion go 2" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-19.html"><img alt="Legion Go 2" loading="lazy" src="img/console_portatil.png"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-19.html"><h3>Legion Go 2</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-19">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-19" type="button">Adicionar ao carrinho</button>
+          </article>
+          <article class="card card-catalogo" data-busca="nintendo switch oled" data-categoria="consoles">
+            <a class="link-produto" href="produtos/consoles/produto-consoles-20.html"><img alt="Nintendo Switch OLED" loading="lazy" src="img/switch oled.jpeg"></a>
+            <a class="nome-produto" href="produtos/consoles/produto-consoles-20.html"><h3>Nintendo Switch OLED</h3></a>
+            <p class="valor-produto" data-preco-id="consoles-20">Preço sob consulta</p>
+            <button class="adicionar-card" data-add-cart="consoles-20" type="button">Adicionar ao carrinho</button>
+          </article>
+        </div>
+      </section>
+      <p class="aviso-catalogo">Os produtos sem preço informado no arquivo original estão marcados como “Preço sob consulta”. No carrinho, o valor desses itens fica pendente até o cadastro do preço.</p>
+    </section>
+    <footer>
+      <p>© 2026 Danado's Tech</p>
+      <p>Projeto acadêmico - ADS</p>
+      <p>Feito por: Gabriel Antonio, Humberto de Campos, Leonardo Brito, Felipe Nascimento, Bruno Palhares e Wendel</p>
+      <a class="fim" href="apresentacao.html">Ver Integrantes</a>
+    </footer>
+  </body>
+</html>
